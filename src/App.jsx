@@ -23,7 +23,7 @@ function App() {
   return (
     <div className="container">
 
-      <h1>Welcome to Rondam Joke Generator</h1>
+      <h1>Welcome to a Rondam Joke Generator</h1>
 
       <div className="content">
 
